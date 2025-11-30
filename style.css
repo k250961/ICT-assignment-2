@@ -1,0 +1,22 @@
+.banner{
+    width: 700px;
+    display: block;
+    margin: 0 auto;
+    border: 2px solid black;
+}
+img{
+
+    width: 700px;
+    border: 2px solid black;
+}
+body{
+    background-color: lightgoldenrodyellow;
+}
+h1{
+    color: darkred;
+}
+.food{
+    width: 400px;
+    border: 2px dashed brown;
+    float: right;
+}
